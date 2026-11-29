@@ -82,6 +82,7 @@ docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+php-fpm8\.4$'
 OCC_OUT="$(docker exec "$NAME" occ status)"
 echo "occ status: ${OCC_OUT}"
 printf '%s' "$OCC_OUT" | grep -q 'installed:'
+docker exec "$NAME" occ integrity:check-core
 
 # Run exact healthcheck and negative closed-port check
 docker exec "$NAME" sh -c "curl -fsSk https://127.0.0.1:443/status.php >/dev/null"
