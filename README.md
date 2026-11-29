@@ -60,10 +60,10 @@ A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)
 | PHP-FPM | `8.4.28` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
-| Uncompressed size (per arch) | `amd64: 534.7 MB, arm64: 1494.2 MB` |
-| Last verified build (UTC) | `2026-11-28` |
-| Published multi-arch digest | `dgcosenza/nextcloud@sha256:96da65456bbeaf99e1d2d66a64d0764d26881bf4b9df1b6f684d5dc0a2c7dd44` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:96da65456bbeaf99e1d2d66a64d0764d26881bf4b9df1b6f684d5dc0a2c7dd44` |
+| Uncompressed size (per arch) | `amd64: 534.7 MB, arm64: 1494.3 MB` |
+| Last verified build (UTC) | `2026-11-29` |
+| Published multi-arch digest | `dgcosenza/nextcloud@sha256:482922d9c85d7dbeb660d6bedf9fbdc8fe652a91af0091ed6dcaa1d68a763fad` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:482922d9c85d7dbeb660d6bedf9fbdc8fe652a91af0091ed6dcaa1d68a763fad` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (74 upstream-unfixed) |
 <!-- versions:end -->
