@@ -111,7 +111,7 @@ if [ "$INSTALLED_VER" != "0.0.0.0" ] && vergt "$INSTALLED_VER" "$IMAGE_VER"; the
 fi
 
 # Always sync core application files from /app/www/src into ephemeral /app/www/public (excluding apps, config, themes, data)
-rsync -rlD --delete --exclude='/apps/' --exclude='/config/' --exclude='/themes/' --exclude='/data/' /app/www/src/ /app/www/public/
+rsync -rlD --exclude='/apps/' --exclude='/config/' --exclude='/themes/' --exclude='/data/' /app/www/src/ /app/www/public/
 
 # On first boot or version upgrade, update shipped apps and seed empty config/themes/data dirs
 if [ "$INSTALLED_VER" = "0.0.0.0" ] || [ -z "$(ls -A /config/www/nextcloud/apps 2>/dev/null)" ]; then
