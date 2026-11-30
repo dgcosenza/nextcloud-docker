@@ -23,7 +23,7 @@
 [![Last Commit](https://img.shields.io/github/last-commit/dgcosenza/nextcloud-docker?logo=github)](https://github.com/dgcosenza/nextcloud-docker/commits/main)
 [![Docker Pulls](https://img.shields.io/docker/pulls/dgcosenza/nextcloud?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/nextcloud)
 [![Docker Image Size](https://img.shields.io/docker/image-size/dgcosenza/nextcloud/latest?logo=docker&logoColor=white)](https://hub.docker.com/r/dgcosenza/nextcloud)
-[![Registries: Docker Hub + GHCR](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/nextcloud-docker/pkgs/container/nextcloud)
+[![Registries: Docker Hub + GHCR + GitLab](https://img.shields.io/badge/registries-Docker%20Hub%20%2B%20GHCR%20%2B%20GitLab-2496ED?logo=docker&logoColor=white)](https://github.com/dgcosenza/nextcloud-docker/pkgs/container/nextcloud)
 [![Packaging License: MIT](https://img.shields.io/badge/packaging-MIT-blue?logo=opensourceinitiative&logoColor=white)](https://github.com/dgcosenza/nextcloud-docker/blob/main/LICENSE)
 [![Upstream License](https://img.shields.io/badge/upstream-AGPL--3.0--or--later-green?logo=opensourceinitiative&logoColor=white)](https://github.com/nextcloud/server/blob/master/COPYING)
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/nextcloud-docker?logo=github)](https://github.com/dgcosenza/nextcloud-docker/issues)
@@ -33,6 +33,7 @@ A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)
 
 - **Docker Hub:** [`dgcosenza/nextcloud`](https://hub.docker.com/r/dgcosenza/nextcloud)
 - **GitHub Container Registry (GHCR):** [`ghcr.io/dgcosenza/nextcloud`](https://github.com/dgcosenza/nextcloud-docker/pkgs/container/nextcloud) (identical signed multi-arch digest)
+- **GitLab Container Registry:** [`registry.gitlab.com/dgcosenza/containers/nextcloud`](https://gitlab.com/dgcosenza/containers/container_registry) (identical signed digest)
 - **Source Repository:** [`dgcosenza/nextcloud-docker`](https://github.com/dgcosenza/nextcloud-docker)
 - **Upstream Application:** [`nextcloud/server`](https://github.com/nextcloud/server) (AGPL-3.0-or-later)
 - **Packaging License:** MIT (see [`LICENSE`](https://github.com/dgcosenza/nextcloud-docker/blob/main/LICENSE) and [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/nextcloud-docker/blob/main/THIRD-PARTY-NOTICES.md))
@@ -64,6 +65,7 @@ A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)
 | Last verified build (UTC) | `2026-11-30` |
 | Published multi-arch digest | `dgcosenza/nextcloud@sha256:430b30c848e8229c2321a05757832040641854e4771eb37f98ea542d8f96e7e5` |
 | GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:430b30c848e8229c2321a05757832040641854e4771eb37f98ea542d8f96e7e5` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud@sha256:430b30c848e8229c2321a05757832040641854e4771eb37f98ea542d8f96e7e5` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (73 upstream-unfixed) |
 <!-- versions:end -->
