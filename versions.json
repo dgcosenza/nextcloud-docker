@@ -11,8 +11,8 @@
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "534.7",
-    "arm64": "1494.3"
+    "amd64": "537.7",
+    "arm64": "1502.3"
   },
   "signed": true,
   "slsa_provenance": true,
@@ -25,10 +25,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-03",
-  "built_at_utc": "2026-12-03T04:24:52Z",
-  "image_digest": "dgcosenza/nextcloud@sha256:360b5efafc444d631e669182189f3e89225005ed60851bb2d273fb3c7f2c764d",
-  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:360b5efafc444d631e669182189f3e89225005ed60851bb2d273fb3c7f2c764d",
+  "build_date": "2026-12-04",
+  "built_at_utc": "2026-12-04T05:37:42Z",
+  "image_digest": "dgcosenza/nextcloud@sha256:f6e0f70e6045c128750a67a2a0b46c9f5247ac7cc61b0521e7b94cd211989426",
+  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:f6e0f70e6045c128750a67a2a0b46c9f5247ac7cc61b0521e7b94cd211989426",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2019-16224",
@@ -76,11 +76,15 @@
     "CVE-2026-135738",
     "CVE-2026-135739",
     "CVE-2026-135740",
+    "CVE-2026-135742",
     "CVE-2026-135743",
     "CVE-2026-137907",
     "CVE-2026-137992",
     "CVE-2026-140370",
+    "CVE-2026-140372",
+    "CVE-2026-140373",
     "CVE-2026-140374",
+    "CVE-2026-140378",
     "CVE-2026-16554",
     "CVE-2026-16742",
     "CVE-2026-29036",
