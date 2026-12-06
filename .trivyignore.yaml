@@ -1,0 +1,8 @@
+# Scoped Trivy ignore rules (audited false positives only).
+# Never ignore real CVEs or real secrets.
+secrets:
+  - id: private-key
+    paths:
+      - app/www/src/3rdparty/web-auth/cose-lib/src/Algorithm/Signature/MLDSA/MLDSA.php
+      - /app/www/src/3rdparty/web-auth/cose-lib/src/Algorithm/Signature/MLDSA/MLDSA.php
+    statement: "False positive: upstream web-auth/cose-lib ML-DSA PEM header template constant in Nextcloud, not a real private key."
