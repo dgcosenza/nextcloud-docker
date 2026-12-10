@@ -125,14 +125,9 @@ RUN set -eux; \
     rm -f /tmp/resign-core.php
 
 # ---- Stage 3: hardened Debian 13 (trixie-slim) Nextcloud runtime ----
-FROM ${DEBIAN_BASE} AS runtime
+FROM ${DEBIAN_BASE} AS runtime-root
 SHELL ["/bin/bash", "-o", "pipefail", "-c"]
 
-ARG NGINX_VERSION
-ARG NEXTCLOUD_VERSION
-ARG BUILD_DATE=unknown
-ARG IMAGE_REVISION=""
-ARG IMAGE_SOURCE="https://github.com/dgcosenza/nextcloud-docker"
 ARG DEBIAN_FRONTEND=noninteractive
 
 RUN set -eux; \
@@ -189,6 +184,20 @@ COPY --from=nextcloud-src --chown=0:0 /app/www/src /app/www/src
 COPY defaults/ /defaults/
 COPY --chmod=0755 scripts/docker-entrypoint.sh /usr/local/bin/docker-entrypoint.sh
 COPY --chmod=0755 scripts/occ /usr/local/bin/occ
+
+# ---- Final stage: flattened rootfs (zero base-upgrade waste in Dive) ----
+FROM scratch AS runtime
+
+ARG NGINX_VERSION
+ARG NEXTCLOUD_VERSION
+ARG BUILD_DATE=unknown
+ARG IMAGE_REVISION=""
+ARG IMAGE_SOURCE="https://github.com/dgcosenza/nextcloud-docker"
+
+# hadolint ignore=DL3067
+COPY --from=runtime-root / /
+
+ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
 
 ENV PUID=1000 \
     PGID=1000 \
