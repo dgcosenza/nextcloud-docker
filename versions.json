@@ -3,32 +3,32 @@
   "upstream_name": "nextcloud/server",
   "upstream_license": "AGPL-3.0-or-later",
   "packaging_license": "MIT",
-  "upstream_version": "35.0.3",
+  "upstream_version": "35.0.4",
   "upstream_commit": "",
-  "changelog_version": "35.0.3",
+  "changelog_version": "35.0.4",
   "architectures": [
     "linux/amd64",
     "linux/arm64"
   ],
   "sizes_mb": {
-    "amd64": "537.9",
-    "arm64": "1502.9"
+    "amd64": "534.9",
+    "arm64": "1491.2"
   },
   "signed": true,
   "slsa_provenance": true,
   "components": {
-    "Nextcloud": "35.0.3",
-    "NGINX": "1.30.8",
+    "Nextcloud": "35.0.4",
+    "NGINX": "1.30.9",
     "PHP-FPM": "8.4.28",
     "Base OS": "Debian 13.8 (trixie-slim)"
   },
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-08",
-  "built_at_utc": "2026-12-08T16:02:05Z",
-  "image_digest": "dgcosenza/nextcloud@sha256:3d3a374ab73454b7ff360f55d809dd3a288579d0350a0f9ac66870ded2ddb92d",
-  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:3d3a374ab73454b7ff360f55d809dd3a288579d0350a0f9ac66870ded2ddb92d",
+  "build_date": "2026-12-10",
+  "built_at_utc": "2026-12-10T22:22:18Z",
+  "image_digest": "dgcosenza/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319",
+  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2019-16224",

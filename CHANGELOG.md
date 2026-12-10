@@ -12,6 +12,19 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Mai
 ---
 <!-- changelog:auto -->
 
+## [35.0.4] — 2026-12-10
+
+### Automated Daily Build
+- Verified components: Nextcloud `35.0.4`, NGINX `1.30.9`, PHP-FPM `8.4.28`, Base OS `Debian 13.8 (trixie-slim)`.
+- Architectures verified: `linux/amd64, linux/arm64` (native smoke tests + Dive efficiency gate).
+- Upstream changes:
+  - Nextcloud updated from 35.0.3 to 35.0.4.
+  - Official stable NGINX updated from 1.30.8 to 1.30.9.
+- Vulnerability gate: **0 fixable findings of any severity** in Trivy and Grype (SBOM scan) (53 upstream-unfixed).
+- Published multi-arch digest (Docker Hub + GHCR + GitLab): `dgcosenza/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319` (Cosign OIDC signed + SPDX/CycloneDX SBOM + SLSA L3 provenance).
+
+---
+
 ## [35.0.3] — 2026-12-08
 
 ### Automated Daily Build
