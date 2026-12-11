@@ -62,16 +62,12 @@ A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 534.9 MB, arm64: 1491.2 MB` |
-| Last verified build (UTC) | `2026-12-10` |
-| Published multi-arch digest | `dgcosenza/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud@sha256:8f07c643645152d436856b01aa88e457af57f3c6aad961fcdccde45eba1c4319` |
+| Last verified build (UTC) | `2026-12-11` |
+| Published multi-arch digest | `dgcosenza/nextcloud@sha256:477b42e8518149a4f99662887b23ad2c8345225c99677d25af1fc47e5b582107` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:477b42e8518149a4f99662887b23ad2c8345225c99677d25af1fc47e5b582107` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud@sha256:477b42e8518149a4f99662887b23ad2c8345225c99677d25af1fc47e5b582107` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
 | Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (53 upstream-unfixed) |
-
-**Recent upstream changes:**
-- Nextcloud updated from 35.0.3 to 35.0.4.
-- Official stable NGINX updated from 1.30.8 to 1.30.9.
 <!-- versions:end -->
 
 ---
