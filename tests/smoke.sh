@@ -53,13 +53,13 @@ echo "Docker healthcheck: healthy"
 # Wait for /status.php to return valid Nextcloud JSON
 READY=0
 for _ in $(seq 1 60); do
-  if ! docker ps -q --filter "name=^/${NAME}$" | grep -q .; then
+  if [ -z "$(docker ps -q --filter "name=^/${NAME}$")" ]; then
     echo "ERROR: nextcloud container exited prematurely:" >&2
     docker logs "$NAME" >&2 || true
     exit 1
   fi
   STATUS_JSON="$(docker exec "$NAME" curl -fsSk --max-time 5 https://127.0.0.1:443/status.php 2>/dev/null || true)"
-  if printf '%s' "$STATUS_JSON" | grep -q '"productname":"Nextcloud"'; then
+  if grep -q '"productname":"Nextcloud"' <<< "$STATUS_JSON"; then
     READY=1
     break
   fi
@@ -75,13 +75,13 @@ echo "status.php: ${STATUS_JSON}"
 # Verify tini PID 1 and non-root abc workers
 PID1_COMM="$(docker exec "$NAME" cat /proc/1/comm)"
 test "$PID1_COMM" = "tini"
-docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+nginx$'
-docker exec "$NAME" ps -eo user,comm | grep -qE '^abc[[:space:]]+php-fpm8\.4$'
+docker exec "$NAME" ps -eo user,comm | grep -E '^abc[[:space:]]+nginx$' >/dev/null
+docker exec "$NAME" ps -eo user,comm | grep -E '^abc[[:space:]]+php-fpm8\.4$' >/dev/null
 
 # Verify occ helper runs cleanly as non-root abc
 OCC_OUT="$(docker exec "$NAME" occ status)"
 echo "occ status: ${OCC_OUT}"
-printf '%s' "$OCC_OUT" | grep -q 'installed:'
+grep -q 'installed:' <<< "$OCC_OUT"
 docker exec "$NAME" occ integrity:check-core
 
 # Run exact healthcheck and negative closed-port check
