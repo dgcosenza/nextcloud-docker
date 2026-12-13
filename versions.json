@@ -26,9 +26,9 @@
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
   "build_date": "2026-12-13",
-  "built_at_utc": "2026-12-13T16:22:49Z",
-  "image_digest": "dgcosenza/nextcloud@sha256:190ad2d0707993d605b2b959bd5151d3960b9b327ea79b3437230180569e9b0f",
-  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:190ad2d0707993d605b2b959bd5151d3960b9b327ea79b3437230180569e9b0f",
+  "built_at_utc": "2026-12-13T19:35:23Z",
+  "image_digest": "dgcosenza/nextcloud@sha256:1599a8164d27aa4879a6bb0996aca80be47eeaa7ad8d95fd9f93c95fa6946196",
+  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:1599a8164d27aa4879a6bb0996aca80be47eeaa7ad8d95fd9f93c95fa6946196",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2019-16224",
