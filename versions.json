@@ -25,10 +25,10 @@
   "base_image": "debian:trixie-slim",
   "base_digest": "sha256:8aa5a7bf5a1955bddbe7d74fcdd0b91ab30e74362a8b73af672b0481b35b44a0",
   "debian_version": "13.8",
-  "build_date": "2026-12-14",
-  "built_at_utc": "2026-12-14T21:45:26Z",
-  "image_digest": "dgcosenza/nextcloud@sha256:cbf299fbf82a412a57a42355f8a3414aeb261c4d8e264f2a1c6a003504dd33f3",
-  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:cbf299fbf82a412a57a42355f8a3414aeb261c4d8e264f2a1c6a003504dd33f3",
+  "build_date": "2026-12-16",
+  "built_at_utc": "2026-12-16T00:48:38Z",
+  "image_digest": "dgcosenza/nextcloud@sha256:94c56c74e85d5d431acde08f650d003a1c9e9d79fb0ff6337a447f18ba7dd648",
+  "ghcr_digest": "ghcr.io/dgcosenza/nextcloud@sha256:94c56c74e85d5d431acde08f650d003a1c9e9d79fb0ff6337a447f18ba7dd648",
   "fixable_critical_high": 0,
   "unfixed_cves": [
     "CVE-2019-16224",
@@ -83,6 +83,7 @@
     "CVE-2026-87933",
     "CVE-2026-88806",
     "CVE-2026-88807",
+    "CVE-2026-91094",
     "CVE-2026-9538"
   ]
 }
