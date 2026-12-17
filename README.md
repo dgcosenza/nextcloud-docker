@@ -58,16 +58,16 @@ A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)
 | --- | --- |
 | Nextcloud | `35.0.4` |
 | NGINX | `1.30.9` |
-| PHP-FPM | `8.4.28` |
+| PHP-FPM | `8.4.29` |
 | Base OS | `Debian 13.8 (trixie-slim)` |
 | Architectures | `linux/amd64, linux/arm64` |
 | Uncompressed size (per arch) | `amd64: 534.9 MB, arm64: 1491.2 MB` |
-| Last verified build (UTC) | `2026-12-16` |
-| Published multi-arch digest | `dgcosenza/nextcloud@sha256:5864323959747e8bcb10373fafed4f09583ac34ae206f98d18a73ffa2909de23` |
-| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:5864323959747e8bcb10373fafed4f09583ac34ae206f98d18a73ffa2909de23` |
-| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud@sha256:5864323959747e8bcb10373fafed4f09583ac34ae206f98d18a73ffa2909de23` |
+| Last verified build (UTC) | `2026-12-17` |
+| Published multi-arch digest | `dgcosenza/nextcloud@sha256:06d7dfe8ac689e2c8450b68692ea2a7cbe004522954e5fc3aa45ea932eb8f3e2` |
+| GHCR mirror | `ghcr.io/dgcosenza/nextcloud@sha256:06d7dfe8ac689e2c8450b68692ea2a7cbe004522954e5fc3aa45ea932eb8f3e2` |
+| GitLab mirror | `registry.gitlab.com/dgcosenza/containers/nextcloud@sha256:06d7dfe8ac689e2c8450b68692ea2a7cbe004522954e5fc3aa45ea932eb8f3e2` |
 | Supply chain | Cosign OIDC signed + SPDX & CycloneDX SBOM attestations + SLSA Build L3 provenance |
-| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (54 upstream-unfixed) |
+| Security gate (Trivy + Grype on SBOM) | **0 fixable findings of any severity** (57 upstream-unfixed) |
 <!-- versions:end -->
 
 ---
