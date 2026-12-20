@@ -1,0 +1,32 @@
+name: Weekly Registry Retention & Cleanup
+
+on:
+  schedule:
+    # Weekly cleanup on Sunday at 03:35 UTC (staggered per repository).
+    - cron: '35 3 * * 0'
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Preview pruning candidates without deleting tags or versions'
+        required: false
+        type: boolean
+        default: true
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cleanup:
+    name: Enforce FNX Labs retention policy
+    permissions:
+      contents: read
+      packages: write
+    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-retention.yml@4d83d5abb9d6390c41405c2ab6605bd05900a4c8
+    with:
+      dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == true }}
+    secrets:
+      DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
+      DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
