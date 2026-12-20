@@ -2,8 +2,8 @@ name: Weekly Registry Retention & Cleanup
 
 on:
   schedule:
-    # Weekly cleanup on Sunday at 03:35 UTC (staggered per repository).
-    - cron: '35 3 * * 0'
+    # Weekly cleanup on Sunday at 04:04 UTC (staggered per repository).
+    - cron: '4 4 * * 0'
   workflow_dispatch:
     inputs:
       dry_run:
@@ -24,10 +24,10 @@ jobs:
     permissions:
       contents: read
       packages: write
-    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-retention.yml@9629de6c5626144d458943a1074be8bad7d00233
+    uses: dgcosenza/dgcosenza.github.io/.github/workflows/reusable-retention.yml@9285327ab02db2ea00f226fb4786d48ab112f5ca
     with:
       dry_run: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run == true }}
-      policy_ref: 9629de6c5626144d458943a1074be8bad7d00233
+      policy_ref: 9285327ab02db2ea00f226fb4786d48ab112f5ca
     secrets:
       DOCKERHUB_USERNAME: ${{ secrets.DOCKERHUB_USERNAME }}
       DOCKERHUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
