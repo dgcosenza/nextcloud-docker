@@ -117,10 +117,10 @@ WORKDIR /app/www/src/3rdparty
 
 RUN set -eux; \
     composer config repositories.webauthn-lib-patched '{"type":"path","url":"/opt/webauthn-lib-patched","options":{"symlink":false}}'; \
-    jq '.require["symfony/dom-crawler"] = "^7.4.27" | .require["symfony/filesystem"] = "^7.4.23" | .require["symfony/http-foundation"] = "^7.4.23" | .require["symfony/mailer"] = "^7.4.24" | .require["symfony/routing"] = "^6.4.51" | .require["web-auth/webauthn-lib"] = "5.3.5"' composer.json > /tmp/3rdparty-composer.json; \
+    jq '.require["guzzlehttp/guzzle"] = "^7.19.1" | .require["symfony/dom-crawler"] = "^7.4.27" | .require["symfony/filesystem"] = "^7.4.23" | .require["symfony/http-foundation"] = "^7.4.23" | .require["symfony/mailer"] = "^7.4.24" | .require["symfony/routing"] = "^6.4.51" | .require["web-auth/webauthn-lib"] = "5.3.5"' composer.json > /tmp/3rdparty-composer.json; \
     mv /tmp/3rdparty-composer.json composer.json; \
     composer update --no-interaction --prefer-dist --with-all-dependencies \
-      symfony/dom-crawler symfony/filesystem symfony/http-foundation symfony/mailer symfony/routing web-auth/webauthn-lib; \
+      guzzlehttp/guzzle symfony/dom-crawler symfony/filesystem symfony/http-foundation symfony/mailer symfony/routing web-auth/webauthn-lib; \
     php /tmp/resign-core.php /app/www/src; \
     rm -f /tmp/resign-core.php
 
