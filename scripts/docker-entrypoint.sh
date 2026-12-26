@@ -178,9 +178,9 @@ shutdown_all() {
   wait "$NGINX_PID" 2>/dev/null || true
   wait "$PHP_PID" 2>/dev/null || true
 }
-trap shutdown_all TERM INT
+trap 'shutdown_all; exit 0' TERM INT
 
-wait -n "$NGINX_PID" "$PHP_PID"
-STATUS=$?
+STATUS=0
+wait -n "$NGINX_PID" "$PHP_PID" || STATUS=$?
 shutdown_all
 exit "$STATUS"
