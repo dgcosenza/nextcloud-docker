@@ -1,4 +1,4 @@
-# Nextcloud — Debian 13 (trixie-slim) / NGINX 1.30 / PHP 8.4 FPM Image
+# Nextcloud - Debian 13 (trixie-slim) / NGINX 1.30 / PHP 8.4 FPM Image
 
 [![Daily CI](https://github.com/dgcosenza/nextcloud-docker/actions/workflows/daily.yml/badge.svg)](https://github.com/dgcosenza/nextcloud-docker/actions/workflows/daily.yml)
 [![OpenSSF Scorecard Workflow](https://github.com/dgcosenza/nextcloud-docker/actions/workflows/scorecard.yml/badge.svg)](https://github.com/dgcosenza/nextcloud-docker/actions/workflows/scorecard.yml)
@@ -30,6 +30,8 @@
 [![GitHub Issues](https://img.shields.io/github/issues/dgcosenza/nextcloud-docker?logo=github)](https://github.com/dgcosenza/nextcloud-docker/issues)
 [![FNX Labs Catalog](https://img.shields.io/badge/catalog-FNX%20Labs-0b1020?logo=githubpages&logoColor=white)](https://dgcosenza.github.io/)
 [![Retention Policy](https://img.shields.io/endpoint?url=https%3A%2F%2Fdgcosenza.github.io%2Fbadges%2Fcatalog%2Fretention.json)](https://dgcosenza.github.io/#retention-policy)
+
+> **What it is for (Cloud, Docs & Files):** Self-hosted private cloud suite for file sync and sharing, calendars, contacts, notes, and collaborative documents powered by source-built HTTP/3 NGINX and PHP 8.4 FPM.
 
 A hardened, drop-in **Nextcloud** container image on **Debian 13 (`trixie-slim`)** combining the SHA-256-verified official Nextcloud server release, source-built **NGINX 1.30** (HTTP/3 QUIC + dynamically linked `ngx_brotli`), and **PHP 8.4 FPM**, maintained by **Daniel G. Cosenza from FNX Labs**.
 
@@ -85,7 +87,7 @@ Identical signed multi-arch digests are published to **Docker Hub** (`dgcosenza/
 | `<version>` (e.g. `35.0.3`) | Moving | Latest verified Debian 13 security rebuild of that Nextcloud release. |
 | `latest` | Moving | Latest verified build tracking the newest official Nextcloud release. |
 
-**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays — see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
+**Retention policy:** Floating/series tags (`latest`, version series) and GitHub Releases are kept indefinitely; current + 2 prior upstream versions are protected; daily `*-YYYYMMDD` snapshots are retained for **30 days** (min 14) and `sha-*` tags for **14 days** (min 7), pruned weekly on Sundays - see the [FNX Labs Retention & Cleanup Policy](https://dgcosenza.github.io/#retention-policy).
 
 **Production pinning:** Pin by registry digest (and review major Nextcloud upgrades before bumping):
 
@@ -266,7 +268,7 @@ docker buildx build \
 
 This repository follows a clear packaging-vs-upstream license split:
 
-- **Container packaging, scripts, CI workflows, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/nextcloud-docker/blob/main/LICENSE) — copyright **Daniel G. Cosenza from FNX Labs**.
-- **Bundled upstream software — Nextcloud Server (`nextcloud/server`) (`upstream: AGPL-3.0-or-later`):** Nextcloud Server is licensed under the [GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)](https://github.com/nextcloud/server/blob/master/COPYING). Bundled NGINX and `ngx_brotli` are BSD-2-Clause; PHP 8.4 is PHP-3.01.
+- **Container packaging, scripts, CI workflows, and documentation (`packaging: MIT`):** Licensed under the [MIT License](https://github.com/dgcosenza/nextcloud-docker/blob/main/LICENSE) - copyright **Daniel G. Cosenza from FNX Labs**.
+- **Bundled upstream software - Nextcloud Server (`nextcloud/server`) (`upstream: AGPL-3.0-or-later`):** Nextcloud Server is licensed under the [GNU Affero General Public License v3.0 or later (`AGPL-3.0-or-later`)](https://github.com/nextcloud/server/blob/master/COPYING). Bundled NGINX and `ngx_brotli` are BSD-2-Clause; PHP 8.4 is PHP-3.01.
 
 Full third-party notices are maintained in [`THIRD-PARTY-NOTICES.md`](https://github.com/dgcosenza/nextcloud-docker/blob/main/THIRD-PARTY-NOTICES.md). Release history is maintained in [`CHANGELOG.md`](https://github.com/dgcosenza/nextcloud-docker/blob/main/CHANGELOG.md).
