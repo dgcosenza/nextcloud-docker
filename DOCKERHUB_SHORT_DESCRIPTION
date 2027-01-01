@@ -1,1 +1,1 @@
-Nextcloud on Debian 13 with source-built NGINX 1.30 (HTTP/3 + Brotli), PHP 8.4, 0 fixable CVEs.
+Nextcloud private cloud (files, calendars, contacts) with HTTP/3 NGINX + PHP 8.4. Debian 13.
